@@ -6,6 +6,10 @@
 
 **플레이: https://ognrlab.github.io/midnight-arc/**
 
+[![플레이 영상 보기](og.jpg)](https://ognrlab.github.io/midnight-arc/play.mp4)
+
+이미지를 누르면 22초 플레이 영상(자동 주행)이 열립니다.
+
 ## 조작
 
 | 키 | 동작 |
@@ -15,7 +19,7 @@
 | 마우스 왼쪽 | 조준 확대 |
 | 마우스 오른쪽 · F | 예광탄 (무제한) |
 | E + 마우스 왼쪽 | 미사일 (레이스당 3회) |
-| 왼쪽 Shift | 스텔스 켜기·끄기 |
+| 왼쪽 Shift | STEALTH 켜기·끄기 |
 | C · 휠 · 1~3 | 시점 전환 |
 | H | 조작키 안내 켜기·끄기 (개러지) |
 | Esc | 일시정지 |
